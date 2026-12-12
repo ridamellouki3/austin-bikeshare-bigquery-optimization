@@ -2,7 +2,7 @@
 
 **Plateforme :** Google Cloud · BigQuery Sandbox  
 **Dataset Public :** `bigquery-public-data.austin_bikeshare.bikeshare_trips`  
-**Volume vérifié :** `2 916 659` trajets (0 valeur nulle, 0 durée invalide)
+**Volume vérifié :** `2 916 659` trajets (0 `start_time` nul ; `start_station_id` nul : 4 447, `end_station_id` nul : 31 788 — voir `docs/phase1_salah_exploration.md`)
 
 ---
 
