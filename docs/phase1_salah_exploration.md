@@ -77,8 +77,28 @@ Screenshot: [`assets/phase1_date_range.png`](../assets/phase1_date_range.png)
 - **Abdollah (Phase 4):** baseline metadata above (2,916,659 rows,
   2013-12-12 → 2026-08-31) for the final report.
 
-## 6. Still to capture
+## 6. Table size and metadata (verified, Details tab, 2026-12-12)
 
-- Table size (MB/GB) from the table **Details** tab, or Step 7 of the SQL
-  script if `INFORMATION_SCHEMA.TABLE_STORAGE` returns rows in Sandbox.
-- Full-column missing-value output (Step 4 of the SQL script).
+Project: `austin-bike-project-516320`
+
+| Metric | Value |
+|---|---|
+| Table size (total logical bytes) | **317.26 MB** |
+| Current physical bytes | 37.95 MB |
+| Number of rows | 2,916,659 |
+| Data location | US |
+| Created | 2023-07-17 |
+| Last modified | 2026-12-12 |
+| Partitioning / clustering | none |
+
+The public table is not partitioned, which is exactly why Phase 3
+(partitioning by `DATE(start_time)`) can cut the bytes scanned on
+date-filtered queries.
+
+Team dataset `austin_bike_lab` exists in the project (location US,
+created 2026-12-01) and is currently empty — ready for Abdo's
+`trips_unpartitioned` and Chouaib's `trips_partitioned`.
+
+**Phase 1 complete:** project + dataset created, team access granted,
+schema documented, volume / missing values / date range / table size
+verified.
